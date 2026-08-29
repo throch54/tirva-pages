@@ -1,0 +1,21 @@
+# Bu depo PUBLIC. Asagidakiler asla girmemeli.
+
+# Google OAuth istemci kimlikleri
+# Kanonik konum depo disinda: ~/.config/tirva/google-oauth-client.json
+client_secret*.json
+*apps.googleusercontent.com.json
+google-oauth-client.json
+credentials.json
+token.json
+
+# Ortam dosyalari
+.env
+.env.*
+
+# Anahtarlar
+*.pem
+*.key
+*.p12
+
+# OS
+.DS_Store
