@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gizlilik Politikası — Tirva</title>
+<style>
+  :root {
+    --bg: #fbfaf8;
+    --card: #ffffff;
+    --ink: #1c1b19;
+    --muted: #5d5a54;
+    --line: #e4e1db;
+    --accent: #2f5d50;
+    --accent-soft: #eef3f1;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #16171a;
+      --card: #1d1f23;
+      --ink: #ecebe8;
+      --muted: #a3a099;
+      --line: #2e3136;
+      --accent: #7fb6a3;
+      --accent-soft: #1f2a27;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 46rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+  .back { display: inline-block; margin-bottom: 1.5rem; color: var(--accent); text-decoration: none; font-size: .9375rem; }
+  .back:hover { text-decoration: underline; }
+  header { border-bottom: 1px solid var(--line); padding-bottom: 1.5rem; margin-bottom: 2rem; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 .35rem; letter-spacing: -.02em; }
+  .updated { color: var(--muted); font-size: .9375rem; margin: 0; }
+  h2 { font-size: 1.125rem; margin: 2.25rem 0 .65rem; letter-spacing: -.01em; }
+  p { margin: 0 0 1rem; }
+  ul { margin: 0 0 1rem; padding-left: 1.25rem; }
+  li { margin-bottom: .45rem; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.25rem 1.35rem;
+    margin: 1.25rem 0;
+  }
+  .card p:last-child, .card ul:last-child { margin-bottom: 0; }
+  .lede {
+    background: var(--accent-soft);
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--accent);
+    border-radius: 8px;
+    padding: 1rem 1.2rem;
+    margin: 0 0 1.75rem;
+  }
+  .lede p { margin: 0; }
+  code, .scope {
+    background: var(--accent-soft);
+    color: var(--accent);
+    border-radius: 6px;
+    padding: .15rem .45rem;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: .8125rem;
+    word-break: break-all;
+  }
+  a { color: var(--accent); }
+  footer {
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: .875rem;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <a class="back" href="index.html">&larr; Tirva</a>
+
+  <header>
+    <h1>Gizlilik Politikası</h1>
+    <p class="updated">Son güncelleme: 29 Ağustos 2026</p>
+  </header>
+
+  <div class="lede">
+    <p>
+      <strong>Tirva hiçbir veri toplamaz.</strong> Uygulamanın sunucusu yoktur;
+      verileriniz cihazınızdan çıkmaz.
+    </p>
+  </div>
+
+  <h2>Toplanan veri</h2>
+  <p>
+    Hiçbiri. Tirva tamamen yerel çalışan bir masaüstü uygulamasıdır. Görevleriniz,
+    projeleriniz, alışkanlıklarınız ve ayarlarınız yalnızca kendi bilgisayarınızdaki
+    bir SQLite veritabanında saklanır.
+  </p>
+  <p>
+    Tirva'nın arkasında bir sunucu, bir hesap sistemi veya bir analiz altyapısı
+    yoktur. Kullanım istatistiği, telemetri veya çökme raporu gönderilmez.
+  </p>
+
+  <h2>Google Takvim bağlantısı</h2>
+  <p>
+    Tirva'nın Google Takvim bağlantısı isteğe bağlıdır ve yalnızca siz açıkça izin
+    verirseniz devreye girer.
+  </p>
+
+  <h2>İstenen Google kapsamı</h2>
+  <div class="card">
+    <p><span class="scope">https://www.googleapis.com/auth/calendar.app.created</span></p>
+    <p>
+      Bu kapsam, erişimi <strong>uygulamanın kendi oluşturduğu takvimle</strong>
+      sınırlar. Tirva yalnızca kendi oluşturduğu "Tirva" adlı takvimi okuyabilir ve
+      bu takvime yazabilir.
+    </p>
+    <p>
+      Google hesabınızdaki <strong>diğer takvimleriniz bu iznin kapsamı dışındadır</strong>;
+      Tirva onları göremez, okuyamaz ve değiştiremez.
+    </p>
+  </div>
+
+  <h2>Veri akışı</h2>
+  <ul>
+    <li>
+      Takvim verisi <strong>doğrudan kullanıcının cihazından</strong> Google Takvim
+      API'sine gider. Arada Tirva'ya ait bir sunucu yoktur.
+    </li>
+    <li>Veri <strong>üçüncü taraflara aktarılmaz</strong>.</li>
+    <li>Veri <strong>satılmaz</strong>.</li>
+    <li>Veri <strong>reklam veya profilleme</strong> amacıyla kullanılmaz.</li>
+  </ul>
+
+  <h2>Saklama</h2>
+  <p>
+    Google erişim ve yenileme anahtarları, kullanıcının <strong>işletim sistemi
+    anahtarlığında</strong> tutulur. Bu anahtarlar düz metin olarak saklanmaz ve
+    cihazdan dışarı gönderilmez.
+  </p>
+
+  <h2>Erişimi iptal etmek</h2>
+  <p>Bağlantıyı istediğiniz zaman iki yoldan kaldırabilirsiniz:</p>
+  <ul>
+    <li>Uygulama içinden <strong>"Bağlantıyı Kes"</strong> seçeneğiyle,</li>
+    <li>
+      veya
+      <a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a>
+      adresinden.
+    </li>
+  </ul>
+
+  <h2>İletişim</h2>
+  <p>
+    Bu politikayla ilgili sorularınız için:
+    <a href="mailto:uguraltuntasacdc@gmail.com">uguraltuntasacdc@gmail.com</a>
+  </p>
+
+  <footer>
+    <p>Tirva &middot; <a href="index.html">Ana sayfa</a> &middot; <a href="kosullar.html">Kullanım Koşulları</a></p>
+  </footer>
+
+</div>
+</body>
+</html>

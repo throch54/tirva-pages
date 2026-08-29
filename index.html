@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tirva</title>
+<style>
+  :root {
+    --bg: #fbfaf8;
+    --card: #ffffff;
+    --ink: #1c1b19;
+    --muted: #5d5a54;
+    --line: #e4e1db;
+    --accent: #2f5d50;
+    --accent-soft: #eef3f1;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #16171a;
+      --card: #1d1f23;
+      --ink: #ecebe8;
+      --muted: #a3a099;
+      --line: #2e3136;
+      --accent: #7fb6a3;
+      --accent-soft: #1f2a27;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 46rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+  header { border-bottom: 1px solid var(--line); padding-bottom: 1.75rem; margin-bottom: 2rem; }
+  h1 { font-size: 2.25rem; line-height: 1.15; margin: 0 0 .4rem; letter-spacing: -.02em; }
+  .tagline { color: var(--muted); font-size: 1.0625rem; margin: 0; }
+  h2 { font-size: 1.1875rem; margin: 2.25rem 0 .65rem; letter-spacing: -.01em; }
+  p { margin: 0 0 1rem; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.25rem 1.35rem;
+    margin: 1.25rem 0;
+  }
+  .card p:last-child { margin-bottom: 0; }
+  .scope {
+    display: inline-block;
+    background: var(--accent-soft);
+    color: var(--accent);
+    border-radius: 6px;
+    padding: .15rem .45rem;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: .8125rem;
+    word-break: break-all;
+  }
+  ul { margin: 0 0 1rem; padding-left: 1.25rem; }
+  li { margin-bottom: .4rem; }
+  nav.links { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2.5rem; }
+  nav.links a {
+    display: inline-block;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: .6rem 1rem;
+    text-decoration: none;
+    color: var(--accent);
+    background: var(--card);
+    font-weight: 600;
+  }
+  nav.links a:hover, nav.links a:focus { border-color: var(--accent); }
+  footer {
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: .875rem;
+  }
+  footer a { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>Tirva</h1>
+    <p class="tagline">Kişisel masaüstü görev ve alışkanlık takip uygulaması.</p>
+  </header>
+
+  <h2>Tirva nedir?</h2>
+  <p>
+    Tirva, kişisel bir masaüstü görev ve alışkanlık takip uygulamasıdır. Tamamen
+    yerel çalışır: verilerinizi kendi bilgisayarınızda bir SQLite veritabanında
+    saklar.
+  </p>
+  <p>
+    Tirva'nın sunucusu ve hesap sistemi yoktur. Kayıt olmanız gerekmez,
+    verileriniz herhangi bir yere yüklenmez.
+  </p>
+
+  <h2>Google Takvim bağlantısı</h2>
+  <div class="card">
+    <p>
+      Tirva'nın Google Takvim bağlantısı <strong>isteğe bağlıdır</strong> ve
+      yalnızca siz açıkça izin verirseniz çalışır.
+    </p>
+    <p>
+      İzin verdiğinizde Tirva, kendi oluşturduğu <strong>"Tirva"</strong> adlı
+      takvime görevlerinizi olay olarak yazar ve bunlara hatırlatma kurar.
+    </p>
+    <p>
+      Tirva <strong>diğer takvimlerinize erişemez</strong>. İstenen Google
+      kapsamı
+      <span class="scope">https://www.googleapis.com/auth/calendar.app.created</span>
+      erişimi uygulamanın kendi oluşturduğu takvimle sınırlar; hesabınızdaki
+      başka hiçbir takvim bu izin kapsamında değildir.
+    </p>
+  </div>
+  <p>
+    Bağlantıyı istediğiniz zaman uygulama içinden <strong>"Bağlantıyı Kes"</strong>
+    ile veya
+    <a href="https://myaccount.google.com/permissions">Google hesap izinleri</a>
+    sayfasından kaldırabilirsiniz.
+  </p>
+
+  <h2>Belgeler</h2>
+  <nav class="links">
+    <a href="gizlilik.html">Gizlilik Politikası</a>
+    <a href="kosullar.html">Kullanım Koşulları</a>
+  </nav>
+
+  <footer>
+    <p>
+      İletişim:
+      <a href="mailto:uguraltuntasacdc@gmail.com">uguraltuntasacdc@gmail.com</a>
+    </p>
+  </footer>
+
+</div>
+</body>
+</html>
